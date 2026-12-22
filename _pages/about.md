@@ -20,7 +20,7 @@ social: true  # includes social icons at the bottom of the page
 
 I am a PhD candidate at the California Institute of Technology (Caltech) in Neurobiology, advised by [Dr. Michael Dickinson](https://dickinsonlab.caltech.edu/).  I am interested in understanding the neural basis and behavior of complex systems.
 
-My research has focused on discovering the neural circuits that control flight, an interdisciplinary project that has spanned the fields of neuroscience, aerodynamics, biomechanics, machine learning, and robotics.  For more details of my work, please see my [project page](/projects/Descending_control_flight/) or my talk at the [COSYNE conference](https://www.youtube.com/live/ebl5bV6X9bc?si=JSyr_oSlFrt3S8sP&t=2681).  
+My research has focused on discovering the neural circuits that control flight, an interdisciplinary project that has spanned the fields of neuroscience, aerodynamics, biomechanics, machine learning, and robotics.  For more details of my work, please see our [publication](https://doi.org/10.1016/j.cub.2026.10.049), the [project page](/projects/Descending_control_flight/), or my talk at the [COSYNE conference](https://www.youtube.com/live/ebl5bV6X9bc?si=JSyr_oSlFrt3S8sP&t=2681).  
 <!-- Or, if you want to try hijacking a fly's altitude control system, test out the [fly game](/fly-game/). -->
 
 <!-- You may be asking why fruit flies? Why flight?
